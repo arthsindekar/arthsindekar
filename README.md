@@ -10,7 +10,7 @@ Web Apps: Kambaz–A college Dashboard, Parking Slot Application.
 
 Database App: EventConnect lets organizer create events and lets users book those events.
 
-Machine Learning : Media bias report generator using various ML models.
+Machine Learning : Media bias detector, Predicting US Congressional Voting
 
 📫 Let's connect
 
